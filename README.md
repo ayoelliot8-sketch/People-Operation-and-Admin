@@ -1,0 +1,1 @@
+Worked on a people operations case study for YipOnline, where I broke down major team challenges, suggested ways to improve onboarding and internal processes, and outlined how to measure success and manage a junior team member.
